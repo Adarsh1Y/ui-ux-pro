@@ -1,0 +1,100 @@
+{
+  "trends": [
+    {
+      "id": "generative-ui",
+      "name": "Generative UI",
+      "description": "AI-powered dynamic interfaces that adapt in real-time based on user behavior, context, and intent",
+      "key_features": ["Dynamic component generation", "Context-aware layouts", "Predictive UI patterns"],
+      "impact": "high",
+      "timeline": "now"
+    },
+    {
+      "id": "multi-modal-interfaces",
+      "name": "Multi-Modal Interfaces",
+      "description": "Interfaces combining voice, gesture, text, and visual inputs for seamless interaction",
+      "key_features": ["Voice-first interactions", "Gesture navigation", "Visual + text hybrid inputs"],
+      "impact": "high",
+      "timeline": "now"
+    },
+    {
+      "id": "micro-animations",
+      "name": "Micro-Interaction Excellence",
+      "description": "Hyper-polished micro-animations that provide feedback, guide attention, and create delight",
+      "key_features": ["Physics-based motion", "State-based transitions", "Meaningful feedback loops"],
+      "impact": "medium",
+      "timeline": "now"
+    },
+    {
+      "id": "glassmorphism-evolution",
+      "name": "Advanced Glassmorphism",
+      "description": "Refined glass effects with depth, blur layering, and dynamic lighting simulation",
+      "key_features": ["Layered blur effects", "Dynamic lighting", "Depth through transparency"],
+      "impact": "medium",
+      "timeline": "2026"
+    },
+    {
+      "id": "accessible-by-default",
+      "name": "Accessibility-First Design",
+      "description": "Accessibility built into design systems from inception, not as an afterthought",
+      "key_features": ["WCAG 3.0 compliance", "Dynamic contrast adjustment", "Screen reader optimization"],
+      "impact": "high",
+      "timeline": "now"
+    },
+    {
+      "id": "dark-mode-native",
+      "name": "Native Dark Mode",
+      "description": "Dark themes designed as primary experiences with proper contrast and color theory",
+      "key_features": ["OLED-optimized blacks", "Adaptive typography", "Color-blind friendly dark palettes"],
+      "impact": "medium",
+      "timeline": "now"
+    },
+    {
+      "id": "ai-assistant-ui",
+      "name": "AI Assistant UI Patterns",
+      "description": "Specialized patterns for AI chatbot and assistant interfaces with conversation-first design",
+      "key_features": ["Chat interface patterns", "Context bubbles", "Suggestion chips", "Streaming responses"],
+      "impact": "high",
+      "timeline": "now"
+    },
+    {
+      "id": "personalization-engineering",
+      "name": "Hyper-Personalization",
+      "description": "Interfaces that adapt based on user history, preferences, and real-time context",
+      "key_features": ["User-specific theming", "Adaptive layouts", "Contextual content prioritization"],
+      "impact": "high",
+      "timeline": "2026"
+    },
+    {
+      "id": "minimalist-functional",
+      "name": "Functional Minimalism",
+      "description": "Stripping away decoration while maximizing functionality and information density",
+      "key_features": ["Data-dense layouts", "Progressive disclosure", "Efficient use of space"],
+      "impact": "medium",
+      "timeline": "now"
+    },
+    {
+      "id": "spatial-computing",
+      "name": "Spatial Computing UI",
+      "description": "UI patterns for AR/VR and spatial interfaces with 3D depth and spatial awareness",
+      "key_features": ["3D navigation", "Spatial gestures", "Depth-based hierarchy"],
+      "impact": "medium",
+      "timeline": "2026"
+    },
+    {
+      "id": "emotional-design",
+      "name": "Emotional Design Systems",
+      "description": "Design systems that account for emotional states and adapt tone accordingly",
+      "key_features": ["Mood-adaptive UI", "Emotion-aware feedback", "Tone-shifting components"],
+      "impact": "medium",
+      "timeline": "2026"
+    },
+    {
+      "id": "performance-obsessed",
+      "name": "Performance as Design",
+      "description": "Design decisions driven by performance metrics, creating inherently fast experiences",
+      "key_features": ["Skeleton screens", "Progressive loading", "Optimistic UI"],
+      "impact": "high",
+      "timeline": "now"
+    }
+  ]
+}

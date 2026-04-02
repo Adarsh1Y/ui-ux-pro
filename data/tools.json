@@ -1,0 +1,207 @@
+{
+  "tools": [
+    {
+      "name": "Figma AI",
+      "url": "https://figma.com/ai",
+      "category": "prompt-to-prototype",
+      "description": "AI-powered design features in Figma including prompts to prototypes, design suggestions, and workflow automation",
+      "features": ["Prompt to prototype", "AI suggestions", "Design automation", "Auto-layout enhancements"],
+      "pricing": "Included in Figma",
+      "research_insight": "Leading tool per UI/UX communities - most comprehensive AI integration"
+    },
+    {
+      "name": "Uizard",
+      "url": "https://uizard.io",
+      "category": "text-to-ui",
+      "description": "AI-powered UI design tool that converts text descriptions into UI designs",
+      "features": ["Text-to-UI", "Wireframe generation", "Mockup creation", "Design templates"],
+      "pricing": "Free tier, Pro from $19/mo",
+      "research_insight": "Most popular UI generator per research - great for rapid prototyping"
+    },
+    {
+      "name": "Framer AI",
+      "url": "https://www.framer.com",
+      "category": "ai-site-builder",
+      "description": "AI-powered website builder with design and animation capabilities",
+      "features": ["AI site generation", "Smart layouts", "Animations", "CMS integration"],
+      "pricing": "Free tier, Pro from $25/mo",
+      "research_insight": "Growing rapidly for AI-powered site building"
+    },
+    {
+      "name": "Galileo AI",
+      "url": "https://www.galileo.ai",
+      "category": "generative-design",
+      "description": "AI-generated UI designs from text descriptions",
+      "features": ["Generative UI", "Design from text", "Multiple variants", "Editable output"],
+      "pricing": "Free tier, Pro from $12/mo",
+      "research_insight": "Strong for generating design alternatives quickly"
+    },
+    {
+      "name": "Midjourney",
+      "url": "https://www.midjourney.com",
+      "category": "image-generation",
+      "description": "AI image generation tool for design inspiration and assets",
+      "features": ["Text-to-image", "Style transfer", "Concept art", "Design assets"],
+      "pricing": "Free trials, Standard $30/mo",
+      "research_insight": "Widely used for design concept visualization"
+    },
+    {
+      "name": "DALL-E",
+      "url": "https://openai.com/dall-e-3",
+      "category": "image-generation",
+      "description": "OpenAI's image generation for creating UI assets and concepts",
+      "features": ["Text-to-image", "Inpainting", "Variations", "High quality"],
+      "pricing": "Credits-based pricing",
+      "research_insight": "Reliable for generating UI mockups and assets"
+    },
+    {
+      "name": "Adobe Firefly",
+      "url": "https://www.adobe.com/firefly",
+      "category": "generative-ai",
+      "description": "Adobe's generative AI for creative design work",
+      "features": ["Image generation", "Vector creation", "Photoshop integration", "Commercial safe"],
+      "pricing": "Included in Creative Cloud",
+      "research_insight": "Enterprise-grade, commercially safe AI generation"
+    },
+    {
+      "name": "Waiframe",
+      "url": "https://waiframe.com",
+      "category": "ai-wireframing",
+      "description": "AI wireframing tool that generates wireframes from plain English descriptions",
+      "features": ["Text-to-wireframe", "Plain English input", "Full wireframes", "Export options"],
+      "pricing": "Free tier, Pro from $15/mo",
+      "research_insight": "Unique for plain English to full wireframes"
+    },
+    {
+      "name": "Designify",
+      "url": "https://www.designify.com",
+      "category": "image-to-design",
+      "description": "AI-powered design automation from images",
+      "features": ["Image to design", "Background removal", "Smart templates", "Brand matching"],
+      "pricing": "Free tier, Pro from $9/mo",
+      "research_insight": "Good for quick design automation"
+    },
+    {
+      "name": "Khroma",
+      "url": "https://www.khroma.co",
+      "category": "color-ai",
+      "description": "AI color palette generator for designers",
+      "features": ["Color generation", "Custom training", "Infinite palettes", "Search by color"],
+      "pricing": "Free",
+      "research_insight": "Excellent for AI-powered color discovery"
+    },
+    {
+      "name": "Colormind",
+      "url": "http://colormind.io",
+      "category": "color-ai",
+      "description": "AI-powered color palette generation",
+      "features": ["Color extraction", "Deep learning", "Trend colors", "Export options"],
+      "pricing": "Free",
+      "research_insight": "Long-standing AI color tool"
+    },
+    {
+      "name": "Fontjoy",
+      "url": "https://fontjoy.com",
+      "category": "typography-ai",
+      "description": "AI font pairing made simple",
+      "features": ["Font pairing", "Mix and match", "Projector view", "One-click copy"],
+      "pricing": "Free",
+      "research_insight": "Simple, effective font pairing AI"
+    },
+    {
+      "name": "Framer Motion",
+      "url": "https://www.framer.com/motion/",
+      "category": "animation-library",
+      "description": "React animation library for complex animations",
+      "features": ["Declarative animations", "Layout animations", "Gesture handling", "Scroll animations"],
+      "pricing": "Free (open source)",
+      "research_insight": "Industry standard for React animations"
+    },
+    {
+      "name": "GSAP",
+      "url": "https://greensock.com/gsap/",
+      "category": "animation-library",
+      "description": "GreenSock Animation Platform for robust animations",
+      "features": ["Timeline sequencing", "ScrollTrigger", "Morphing", "Performance optimized"],
+      "pricing": "Free for most uses, Club GSAP for premium",
+      "research_insight": "Most powerful animation library for complex sequences"
+    },
+    {
+      "name": "Lottie",
+      "url": "https://lottiefiles.com/",
+      "category": "animation-library",
+      "description": "Library for after effects animations in web/mobile",
+      "features": ["After Effects export", "JSON animations", "Lightweight", "Cross-platform"],
+      "pricing": "Free tier, Pro for teams",
+      "research_insight": "Standard for high-quality vector animations"
+    },
+    {
+      "name": "Animate.css",
+      "url": "https://animate.style/",
+      "category": "animation-library",
+      "description": "CSS animation library with ready-to-use animations",
+      "features": ["Plug and play", "CSS-based", "90+ animations", "Customizable"],
+      "pricing": "Free (open source)",
+      "research_insight": "Quickest way to add CSS animations"
+    },
+    {
+      "name": "React Spring",
+      "url": "https://www.react-spring.dev/",
+      "category": "animation-library",
+      "description": "Spring-physics based animation library for React",
+      "features": ["Physics-based", "Declarative", "Gesture support", "Performance"],
+      "pricing": "Free (open source)",
+      "research_insight": "Great alternative to Framer Motion with physics"
+    },
+    {
+      "name": "Motion One",
+      "url": "https://motion.dev/",
+      "category": "animation-library",
+      "description": "Fast, small animation library built on Web Animations API",
+      "features": ["Small bundle", "WAAPI-based", "Scroll animations", "SVG animations"],
+      "pricing": "Free (open source)",
+      "research_insight": "Lightweight alternative for performance-conscious projects"
+    },
+    {
+      "name": "Locomotive Scroll",
+      "url": "https://locomotivetools.github.io/locomotive-scroll/",
+      "category": "scroll-animation",
+      "description": "Smooth scrolling with momentum and effects",
+      "features": ["Momentum scrolling", "Parallax", "Scroll effects", "Mobile support"],
+      "pricing": "Free (open source)",
+      "research_insight": "Popular for immersive scrolling experiences"
+    },
+    {
+      "name": "Anime.js",
+      "url": "https://animejs.com/",
+      "category": "animation-library",
+      "description": "Lightweight JavaScript animation library",
+      "features": ["Timeline control", "SVG animation", "Chaining", "Easing functions"],
+      "pricing": "Free (open source)",
+      "research_insight": "Great for vanilla JS projects"
+    },
+    {
+      "name": "AutoAnimate",
+      "url": "https://formkit.com/auto-animate/",
+      "category": "animation-library",
+      "description": "Zero-config list animations for any framework",
+      "features": ["Zero setup", "Framework agnostic", "List animations", "Add/remove/ reorder"],
+      "pricing": "Free (open source)",
+      "research_insight": "Easiest way to animate lists and collections"
+    }
+  ],
+  "categories": [
+    {"id": "prompt-to-prototype", "name": "Prompt to Prototype", "description": "Convert text prompts directly to UI designs"},
+    {"id": "text-to-ui", "name": "Text-to-UI", "description": "Generate UI from text descriptions"},
+    {"id": "ai-site-builder", "name": "AI Site Builder", "description": "Build websites with AI assistance"},
+    {"id": "generative-design", "name": "Generative Design", "description": "AI-generated UI designs"},
+    {"id": "image-generation", "name": "Image Generation", "description": "Create design assets with AI"},
+    {"id": "generative-ai", "name": "Generative AI", "description": "Adobe's AI creative tools"},
+    {"id": "ai-wireframing", "name": "AI Wireframing", "description": "AI-powered wireframe generation"},
+    {"id": "image-to-design", "name": "Image to Design", "description": "Convert images to designs"},
+    {"id": "color-ai", "name": "Color AI", "description": "AI-powered color tools"},
+    {"id": "typography-ai", "name": "Typography AI", "description": "AI-powered typography tools"},
+    {"id": "animation-library", "name": "Animation Library", "description": "Libraries for implementing animations"},
+    {"id": "scroll-animation", "name": "Scroll Animation", "description": "Tools for scroll-driven animations"}
+  ]
+}

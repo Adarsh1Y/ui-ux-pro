@@ -1,0 +1,24 @@
+{
+  "name": "ui-ux-pro",
+  "displayName": "UI/UX Pro",
+  "description": "AI-powered design intelligence with 67 UI styles, 161 color palettes, 57 font pairings, 161 industry reasoning rules, AI design tools, and design system generator for building professional UI/UX.",
+  "version": "1.0.0",
+  "author": "Adarsh",
+  "license": "MIT",
+  "homepage": "https://github.com/Adarsh1Y/ui-ux-pro",
+  "repository": "https://github.com/Adarsh1Y/ui-ux-pro",
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "design-system",
+    "color-palette",
+    "typography",
+    "ai-design",
+    "opencode-skill"
+  ],
+  "platforms": [
+    "opencode"
+  ],
+  "install": "git clone https://github.com/Adarsh1Y/ui-ux-pro ~/.opencode/skills/ui-ux-pro"
+}
